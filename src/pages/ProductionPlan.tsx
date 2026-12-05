@@ -8,6 +8,7 @@ function ProductionPlan() {
 
       <div className="panel">
         <div className="panel-title">생산계획 목록</div>
+        <div className="table-scroll">
         <table className="data-table">
           <thead>
             <tr>
@@ -37,6 +38,7 @@ function ProductionPlan() {
             })}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   )

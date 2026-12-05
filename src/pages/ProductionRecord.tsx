@@ -62,6 +62,7 @@ function ProductionRecord() {
 
       <div className="panel">
         <div className="panel-title">최근 실적</div>
+        <div className="table-scroll">
         <table className="data-table">
           <thead>
             <tr>
@@ -88,6 +89,7 @@ function ProductionRecord() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   )

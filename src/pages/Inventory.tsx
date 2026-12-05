@@ -8,6 +8,7 @@ function Inventory() {
 
       <div className="panel">
         <div className="panel-title">재고 목록</div>
+        <div className="table-scroll">
         <table className="data-table">
           <thead>
             <tr>
@@ -41,6 +42,7 @@ function Inventory() {
             })}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   )

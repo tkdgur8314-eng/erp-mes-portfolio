@@ -25,6 +25,7 @@ function EquipmentMonitor() {
 
       <div className="panel">
         <div className="panel-title">설비 목록 (표)</div>
+        <div className="table-scroll">
         <table className="data-table">
           <thead>
             <tr>
@@ -47,6 +48,7 @@ function EquipmentMonitor() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   )
